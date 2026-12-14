@@ -1,0 +1,1 @@
+(()=>{const media=document.querySelector('.hero-media');if(!media)return;const frame=document.createElement('iframe');frame.src='animated-logo.html';frame.title='لوگوی متحرک تیک دکور';media.replaceChildren(frame);})();
